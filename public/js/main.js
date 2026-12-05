@@ -125,7 +125,7 @@ getData().then(dataResponse => {
             // Tooltip configuration
             const tooltipOffset = {
                 top: -145,
-                right: -215
+                right: -340
             };
             
             // Set position of tooltip in x- and y-dimensions
