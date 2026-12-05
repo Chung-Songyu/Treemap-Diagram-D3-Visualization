@@ -1,0 +1,89 @@
+body {
+    background-color: rgba(255, 240, 215, 0.3);
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    color: rgba(70, 55, 5, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Title */
+#title {
+    margin: 10px 0px 0px 0px;
+    font-size: 52px;
+    font-weight: bold;
+}
+
+/* Description */
+#description {
+    margin: 0px 0px 20px 0px;
+    font-weight: bold;
+}
+
+/* Container For Treemap + Legend */
+#container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Treemap */
+#main-svg {
+    box-shadow: 0 12px 22px rgba(0,0,0,0.30), 0 6px 7px rgba(0,0,0,0.34);
+}
+
+/* Leaf Text */
+.tile-text {
+    font-size: 16px;
+}
+
+.selected {
+    /* Border */
+    stroke: black;
+    stroke-width: 2px;
+}
+
+/* Tooltip */
+#tooltip {
+    position: absolute;
+    width: 200px;
+    background-color: rgba(240, 240, 240, 1);
+    border-radius: 5px;
+    box-shadow: 0 9px 19px rgba(0,0,0,0.30), 0 5px 5px rgba(0,0,0,0.34);
+    padding: 5px 10px 5px 10px;
+    font-size: 18px;
+    overflow-wrap: break-word;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Legend */
+#legend-svg {
+    margin: 30px 0px 30px 0px;
+}
+
+.legend-item {
+    stroke: black;
+}
+
+.legend-text {
+    font-size: 20px;
+}
+
+/* Error Message */
+#error {
+    font-size: 36px;
+    color: red;
+}
+
+/* Mobile settings */
+@media (max-width: 1625px) {
+    body {
+        width: 1625px;
+    }
+}

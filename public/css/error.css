@@ -1,0 +1,12 @@
+/* Error Page */
+body {
+    background-color: rgba(255, 240, 215, 0.3);
+    margin: 0px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+}
